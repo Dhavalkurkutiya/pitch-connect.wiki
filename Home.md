@@ -1,8 +1,5 @@
-Here’s a sample structure for creating a **GitHub Wiki Page** to document the features you’ve added to your **PitchConnect** project. It provides clear and organized instructions for showcasing your updates.
 
----
-
-## **GitHub Wiki Page: PitchConnect Documentation**
+## **PitchConnect Documentation**
 
 ### **Home Page**
 Welcome to the official documentation for **PitchConnect**, a platform that empowers entrepreneurs to showcase their ideas, receive feedback, and connect with innovators and investors.
